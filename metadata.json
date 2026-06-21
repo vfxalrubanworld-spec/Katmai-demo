@@ -1,0 +1,6 @@
+{
+  "name": "Kaamdar.AI",
+  "description": "Premium landing page and pilot command dashboard to hire, configure, deploy and monitor AI employees in seconds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
